@@ -4,7 +4,7 @@
 window.HKBOSSKIT_CONFIG = {
   brandZh: "港企合規管家 HKBossKit",
   brandEn: "HKBossKit — HK SME Compliance Suite",
-  whatsappNumber: "85290000000", // Replace with your HK WhatsApp number (no '+' or spaces)
+  whatsappNumber: "85294884718", // Personal HK WhatsApp (easily swappable anytime)
   contactEmail: "hello@example.com",
   fpsDisplayNote: "轉數快 FPS / PayMe（HKD 零手續費，付款後即時電郵／WhatsApp 發送 2027 Excel 正版檔案）",
   checkoutLinks: {
