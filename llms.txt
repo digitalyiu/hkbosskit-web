@@ -1,0 +1,13 @@
+# HKBossKit (港企合規管家)
+
+> 100% browser-local Hong Kong SME compliance calculators and one-time buyout Excel toolkits for 2026–2027 Hong Kong labor and tax rules: 417/468 Continuous Contract rule, eMPF, MPF Offsetting Abolition, HK$43.10 minimum wage, 713 ADW, FPS EMVCo QR invoicing, and IRD BIR51/BIR52/BIR60 Profits Tax prep.
+
+## Free Browser-Only Tools (Zero Data Upload)
+- 468 Rolling Hours Checker & Next-Week Safe Roster Cap
+- HK Payroll, HK$43.10 Min Wage, eMPF, 713 ADW & Post-May-2025 MPF Offsetting Calculator
+- Bilingual Hong Kong FPS QR Quotation & Invoice PDF Generator
+
+## One-Time Buyout 2027 Excel Kits (No Monthly SaaS Fees)
+- Kit #1 (HK$348): HK 468 Roster, Payroll & eMPF Compliance Engine 2027
+- Kit #2 (HK$248): HK Freelancer & Small Business FPS Invoice + IRD Profits Tax Prep Pack 2026/27
+- Bundle (HK$498): Complete 2027 HK Boss Compliance Bundle (Both Kits + 1-Year Statutory Updates)

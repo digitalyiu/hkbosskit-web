@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>港企合規管家 HKBossKit — 免費香港 468 連續性合約、eMPF、取消對沖及 FPS QR 發票計算機</title>
+  <meta name="description" content="100% 瀏覽器本地運算、零伺服器上傳。免費香港 468 滾動工時預警器、HK$43.10 最低工資與 713/MPF/取消強積金對沖計算機、以及 FPS 轉數快 QR 報價單／發票生成器。附 2027 買斷版 Excel 合規神器。" />
+  <link rel="canonical" href="https://digitalyiu.github.io/hkbosskit-web/" />
+  <link rel="alternate" hreflang="zh-HK" href="https://digitalyiu.github.io/hkbosskit-web/" />
+  <link rel="alternate" hreflang="en" href="https://digitalyiu.github.io/hkbosskit-web/?lang=en" />
+  <meta property="og:site_name" content="HKBossKit 港企合規管家" />
+  <meta property="og:title" content="港企合規管家 HKBossKit — 免費香港 468 / eMPF / 取消對沖 / FPS QR 發票工具" />
+  <meta property="og:description" content="100% 瀏覽器本地運算・零伺服器上傳。一次買斷 2027 香港小企 Excel 合規神器，告別月費 HR 軟件。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "HKBossKit 港企合規管家",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, Excel, Google Sheets",
+        "offers": [
+          { "@type": "Offer", "name": "HK 468 Roster, Payroll & eMPF Engine 2027", "priceCurrency": "HKD", "price": "348" },
+          { "@type": "Offer", "name": "HK FPS Invoice & IRD Profits Tax Kit 2026/27", "priceCurrency": "HKD", "price": "248" },
+          { "@type": "Offer", "name": "2027 Complete HK Boss Bundle", "priceCurrency": "HKD", "price": "498" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "香港「468 連續性合約」點計？幾時生效？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "「468 規定」已於 2026 年 1 月 18 日生效：僱員連續受僱 4 星期或以上，每週工時達 17 小時，或任何連續 4 星期合計工時達 68 小時，即屬連續性合約並享有完整《僱傭條例》福利。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "免費工具會否上傳我的員工薪金或發票資料？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "絕不會。HKBossKit 所有計算機及 FPS QR 發票生成器均 100% 於您的瀏覽器本地運行，零伺服器上傳，保障香港中小企私隱。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-name" data-i18n="brandName">港企合規管家</span>
+        <span class="brand-tag" data-i18n="brandTag">HKBossKit 2027</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#tools" data-i18n="navTools">免費合規工具</a>
+        <a href="#kits" data-i18n="navKits">2027 Excel 買斷包</a>
+        <a href="#why-buyout" data-i18n="navCompare">點解唔用月費 SaaS</a>
+      </nav>
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" id="btn-lang-zh" class="lang-btn" aria-pressed="true">繁體中文</button>
+          <button type="button" id="btn-lang-en" class="lang-btn" aria-pressed="false">English</button>
+        </div>
+        <a href="#kits" class="btn btn-crimson btn-sm" data-i18n="headerCta">HK$498 全套買斷</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="eyebrow">2026–2027 香港最新勞工及稅務法例 · 100% 瀏覽器本地運算・資料零上傳</p>
+        <h1 data-i18n="heroTitle">唔使月月俾幾百蚊買 HR 軟件。一個瀏覽器 + Excel 搞掂 468、eMPF、取消對沖同 FPS 開單。</h1>
+        <p class="hero-sub" data-i18n="heroSub">
+          專為香港小店、餐飲、零售、補習社、診所及 Freelancer 而設：即時檢查 2026 年 1 月生效嘅「468 連續性合約」、HK$43.10 最低工資、eMPF 供款、取消強積金對沖拆帳，仲有免費 FPS 轉數快 QR 報價單／發票 PDF 生成器。
+        </p>
+        <div class="hero-meta">
+          <span data-i18n="meta1">✓ 468 新例（2026.01.18 生效）</span>
+          <span data-i18n="meta2">✓ 最低工資 HK$43.10（2026.05.01 生效）</span>
+          <span data-i18n="meta3">✓ eMPF + 取消對沖分拆</span>
+          <span data-i18n="meta4">✓ 零伺服器上傳・私隱 100% 本地</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 3-Tool Compliance Workbench -->
+    <section class="workbench" id="tools">
+      <div class="container">
+        <div class="tool-tabs" role="tablist">
+          <button type="button" id="tab-btn-468" class="tool-tab active" data-i18n="tab468">① 468 滾動工時預警器</button>
+          <button type="button" id="tab-btn-mpf" class="tool-tab" data-i18n="tabMpf">② 713 / MPF / 取消對沖計算機</button>
+          <button type="button" id="tab-btn-fps" class="tool-tab" data-i18n="tabFps">③ FPS 轉數快 QR 發票生成器</button>
+        </div>
+
+        <!-- TOOL 1: 468 Rolling Checker -->
+        <div id="tool-panel-468" class="panel-card">
+          <div class="panel-head">
+            <h2 data-lang-only="zh-HK">468 / 417 兼職滾動工時預警計算機（2026 年新例）</h2>
+            <h2 data-lang-only="en" class="hidden">468 / 417 Continuous Contract Rolling Hours Checker (2026 Rule)</h2>
+            <span class="panel-note">Cap. 57 · 17h/wk × 4 OR ≥68h / 4 wks</span>
+          </div>
+
+          <div id="banner-468" class="status-banner status-warning"></div>
+
+          <div class="grid-3" style="margin-bottom: 20px;">
+            <div class="kpi-box">
+              <div class="kpi-lbl">最高連續 4 週工時 / Peak 4-Wk Sum</div>
+              <div id="kpi-468-peak" class="kpi-val">—</div>
+              <div class="kpi-sub">紅線門檻 Threshold: 68.0 hrs</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-lbl">最近 3 週累計 / Last 3 Weeks Sum</div>
+              <div id="kpi-468-last3" class="kpi-val">—</div>
+              <div class="kpi-sub">W6 + W7 + W8</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-lbl">下週安全排更上限 / Next-Wk Safe Cap</div>
+              <div id="kpi-468-safe" class="kpi-val" style="color: var(--jade);">—</div>
+              <div class="kpi-sub">保持 4 週總工時 ≤ 67 hrs</div>
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <div class="field"><label for="wk-1">Week 1 (hrs)</label><input id="wk-1" type="number" step="0.5" min="0" value="14" /></div>
+            <div class="field"><label for="wk-2">Week 2 (hrs)</label><input id="wk-2" type="number" step="0.5" min="0" value="18" /></div>
+            <div class="field"><label for="wk-3">Week 3 (hrs)</label><input id="wk-3" type="number" step="0.5" min="0" value="16" /></div>
+            <div class="field"><label for="wk-4">Week 4 (hrs)</label><input id="wk-4" type="number" step="0.5" min="0" value="15" /></div>
+            <div class="field"><label for="wk-5">Week 5 (hrs)</label><input id="wk-5" type="number" step="0.5" min="0" value="19" /></div>
+            <div class="field"><label for="wk-6">Week 6 (hrs)</label><input id="wk-6" type="number" step="0.5" min="0" value="12" /></div>
+            <div class="field"><label for="wk-7">Week 7 (hrs)</label><input id="wk-7" type="number" step="0.5" min="0" value="16" /></div>
+            <div class="field"><label for="wk-8">Week 8 (hrs)</label><input id="wk-8" type="number" step="0.5" min="0" value="14" /></div>
+          </div>
+
+          <table class="mini-table">
+            <thead>
+              <tr>
+                <th>週次 / Wk</th>
+                <th>當週工時 / Hrs</th>
+                <th>4 週滾動總計 / 4-Wk Sum</th>
+                <th>狀態 / Status</th>
+                <th>合規備註 / Rule Note</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-468"></tbody>
+          </table>
+        </div>
+
+        <!-- TOOL 2: Payroll, MPF, 713 ADW & MPF Offsetting Abolition -->
+        <div id="tool-panel-mpf" class="panel-card hidden">
+          <div class="panel-head">
+            <h2 data-lang-only="zh-HK">計糧・最低工資 HK$43.10・eMPF・713 平均日薪及取消對沖計算機</h2>
+            <h2 data-lang-only="en" class="hidden">HK Payroll, HK$43.10 Min Wage, eMPF, 713 ADW & Offsetting Split</h2>
+            <span class="panel-note">2026–2027 Statutory Rates</span>
+          </div>
+
+          <div class="grid-2">
+            <!-- Left: Monthly Payroll + 713 -->
+            <div>
+              <h3 style="margin-top:0;color:var(--navy);">A. 月薪・MPF・713 平均日薪（ADW）</h3>
+              <div id="mw-alert" class="status-banner status-safe"></div>
+
+              <div class="grid-2" style="gap:10px;">
+                <div class="field"><label for="mpf-wage">月薪 Relevant Income (HK$)</label><input id="mpf-wage" type="number" min="0" step="100" value="16500" /></div>
+                <div class="field"><label for="mpf-hours">當月總工時 Hours Worked</label><input id="mpf-hours" type="number" min="1" step="1" value="176" /></div>
+                <div class="field"><label for="adw-12m">過去 12 個月總工資 (HK$)</label><input id="adw-12m" type="number" min="0" step="1000" value="198000" /></div>
+                <div class="field"><label for="adw-dis-wage">不予計算工資 Disregarded ($)</label><input id="adw-dis-wage" type="number" min="0" step="100" value="0" /></div>
+                <div class="field"><label for="adw-dis-days">不予計算日數 Disregarded Days</label><input id="adw-dis-days" type="number" min="0" max="364" value="0" /></div>
+              </div>
+
+              <div class="grid-3" style="margin-top:10px;">
+                <div class="kpi-box"><div class="kpi-lbl">僱主 MPF (5%)</div><div id="out-er-mpf" class="kpi-val">—</div></div>
+                <div class="kpi-box"><div class="kpi-lbl">僱員 MPF</div><div id="out-ee-mpf" class="kpi-val">—</div><div class="kpi-sub">&lt;$7,100 豁免</div></div>
+                <div class="kpi-box"><div class="kpi-lbl">實出糧 Net Pay</div><div id="out-net-pay" class="kpi-val">—</div></div>
+                <div class="kpi-box"><div class="kpi-lbl">713 平均日薪</div><div id="out-adw" class="kpi-val">—</div><div class="kpi-sub">法定假／年假</div></div>
+                <div class="kpi-box"><div class="kpi-lbl">疾病津貼 (4/5)</div><div id="out-sick" class="kpi-val">—</div></div>
+                <div class="kpi-box"><div class="kpi-lbl">eMPF 逾期 5% 罰款</div><div id="out-late" class="kpi-val" style="color:var(--danger);">—</div><div class="kpi-sub">每月 10 號到期</div></div>
+              </div>
+            </div>
+
+            <!-- Right: Abolition of MPF Offsetting -->
+            <div>
+              <h3 style="margin-top:0;color:var(--navy);">B. 取消強積金對沖（2025.05.01 轉制日分拆）</h3>
+              <div class="grid-2" style="gap:10px;">
+                <div class="field"><label for="off-pre-yrs">轉制前年資 Pre-May 2025 (Yrs)</label><input id="off-pre-yrs" type="number" step="0.25" min="0" value="3.5" /></div>
+                <div class="field"><label for="off-post-yrs">轉制後年資 Post-May 2025 (Yrs)</label><input id="off-post-yrs" type="number" step="0.25" min="0" value="1.7" /></div>
+                <div class="field"><label for="off-pre-wage">轉制前最後月薪 (Cap $22,500)</label><input id="off-pre-wage" type="number" min="0" step="500" value="20000" /></div>
+                <div class="field"><label for="off-post-wage">離職前最後月薪 (Cap $22,500)</label><input id="off-post-wage" type="number" min="0" step="500" value="22500" /></div>
+                <div class="field"><label for="off-mpf-accrued">僱主強制 MPF 累算權益 ($)</label><input id="off-mpf-accrued" type="number" min="0" step="1000" value="55000" /></div>
+              </div>
+
+              <div class="grid-3" style="margin-top:10px;">
+                <div class="kpi-box"><div class="kpi-lbl">轉制前部分 (可對沖)</div><div id="out-off-pre" class="kpi-val">—</div></div>
+                <div class="kpi-box"><div class="kpi-lbl">轉制後部分 (不可對沖)</div><div id="out-off-post" class="kpi-val" style="color:var(--crimson);">—</div></div>
+                <div class="kpi-box"><div class="kpi-lbl">MPF 成功對沖額</div><div id="out-off-used" class="kpi-val" style="color:var(--jade);">—</div></div>
+                <div class="kpi-box"><div class="kpi-lbl">資助前現金支出</div><div id="out-off-cash" class="kpi-val">—</div></div>
+                <div class="kpi-box"><div class="kpi-lbl">首 3 年政府資助估算</div><div id="out-off-subsidy" class="kpi-val" style="color:var(--jade);">—</div><div class="kpi-sub">50 萬總額內封頂 $3,000/人</div></div>
+                <div class="kpi-box"><div class="kpi-lbl">資助後僱主實付</div><div id="out-off-net-after" class="kpi-val">—</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TOOL 3: HK FPS QR Invoice Builder -->
+        <div id="tool-panel-fps" class="panel-card hidden">
+          <div class="panel-head no-print">
+            <h2 data-lang-only="zh-HK">免費香港 FPS 轉數快 QR 報價單／發票生成器（支援直接印 PDF）</h2>
+            <h2 data-lang-only="en" class="hidden">Free HKMA FPS EMVCo QR Invoice & Quotation Builder (Print to PDF)</h2>
+            <span class="panel-note">HKMA Common QR · CRC16-CCITT Verified</span>
+          </div>
+
+          <div class="grid-2">
+            <div class="no-print">
+              <div class="grid-2" style="gap:10px;">
+                <div class="field"><label for="inv-seller">收款公司 / Freelancer 名稱</label><input id="inv-seller" type="text" value="Apex Creative HK" /></div>
+                <div class="field"><label for="inv-client">客戶名稱 Client Name</label><input id="inv-client" type="text" value="Harbour Dental Ltd." /></div>
+                <div class="field"><label for="inv-no">發票編號 Invoice #</label><input id="inv-no" type="text" value="INV-2027-001" /></div>
+                <div class="field"><label for="inv-date">日期 Date</label><input id="inv-date" type="date" value="2027-01-02" /></div>
+                <div class="field">
+                  <label for="inv-proxy-type">轉數快收款類型 FPS Proxy</label>
+                  <select id="inv-proxy-type">
+                    <option value="mobile">香港手機號碼 (+852)</option>
+                    <option value="fps_id">FPS ID 轉數快識別碼</option>
+                    <option value="email">電郵地址 Email</option>
+                  </select>
+                </div>
+                <div class="field"><label for="inv-proxy-val">FPS 號碼 / ID / Email</label><input id="inv-proxy-val" type="text" value="91234567" /></div>
+              </div>
+              <div class="field"><label for="inv-item-desc">服務項目說明 Line Item Description</label><input id="inv-item-desc" type="text" value="2027 網站設計及 AI 搜尋優化服務 / Website & GEO Setup" /></div>
+              <div class="grid-2" style="gap:10px;">
+                <div class="field"><label for="inv-qty">數量 Qty</label><input id="inv-qty" type="number" min="1" value="1" /></div>
+                <div class="field"><label for="inv-rate">單價 Unit Price (HK$)</label><input id="inv-rate" type="number" min="0" step="50" value="3800" /></div>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
+                <button type="button" id="btn-print-inv" class="btn btn-navy" data-i18n="printBtn">列印 / 另存 PDF 發票</button>
+                <button type="button" id="btn-copy-fps" class="btn btn-outline" data-i18n="copyPayloadBtn">複製 EMVCo FPS 編碼</button>
+              </div>
+              <div id="fps-payload-text" class="payload-box"></div>
+            </div>
+
+            <!-- Live Printable HK Invoice -->
+            <div class="invoice-preview">
+              <div class="inv-top">
+                <div>
+                  <h3 class="inv-title" id="prev-seller">Apex Creative HK</h3>
+                  <div style="font-size:12px;color:var(--muted);">INVOICE / 正式發票 (HKD)</div>
+                </div>
+                <div class="inv-meta">
+                  <div><strong>No:</strong> <span id="prev-no" class="mono">INV-2027-001</span></div>
+                  <div><strong>Date:</strong> <span id="prev-date">2027-01-02</span></div>
+                  <div><strong>Bill To:</strong> <span id="prev-client">Harbour Dental Ltd.</span></div>
+                </div>
+              </div>
+
+              <table class="mini-table" style="margin-top:0;">
+                <thead>
+                  <tr>
+                    <th>項目 Description</th>
+                    <th>數量 Qty</th>
+                    <th>單價 Rate</th>
+                    <th>金額 Amount</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td id="prev-item-desc">2027 網站設計及 AI 搜尋優化服務</td>
+                    <td id="prev-qty" class="mono">1</td>
+                    <td id="prev-rate" class="mono">HK$3,800.00</td>
+                    <td id="prev-total" class="mono">HK$3,800.00</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="inv-footer">
+                <div>
+                  <div style="font-size:12px;font-weight:700;color:var(--navy);">轉數快 FPS 即時付款 / Pay via HK FPS</div>
+                  <div id="prev-fps-label" style="font-size:12px;color:var(--ink-2);margin-top:3px;"></div>
+                  <div style="font-size:11px;color:var(--muted);margin-top:4px;">請用香港銀行 App 或 PayMe 掃描右側二維碼付款。</div>
+                </div>
+                <div class="qr-wrap">
+                  <div id="qr-canvas"></div>
+                  <div class="qr-caption">HKMA FPS QR</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paid 2027 Excel Buyout Store -->
+    <section class="section section-wash" id="kits">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="storeTitle">2027 港企 Excel 買斷神器（一次性付款・零月費）</h2>
+          <p data-i18n="storeSub">傳統香港 HR／會計雲端系統每年動輒 HK$3,600–$12,000。HKBossKit 一次買斷，100% 保留喺你部電腦，公式經自動化測試零錯誤。</p>
+        </div>
+
+        <div class="kit-grid">
+          <article class="kit-card">
+            <div class="kit-badge">Kit #1 · HR &amp; 兼職排更</div>
+            <h3 data-i18n="kit1Name">港企 468 排更・計糧・eMPF 神器 2027</h3>
+            <div class="kit-price" data-i18n="kit1Price">HK$348</div>
+            <div class="kit-term" data-i18n="kit1Term">一次性買斷 · 支援 Excel &amp; Google Sheets</div>
+            <ul class="kit-list" data-lang-only="zh-HK">
+              <li>全年 52 週 468 滾動工時表（紅／黃／綠自動預警）</li>
+              <li>自動核對 HK$43.10 最低工資與 HK$17,600 工時記錄紅線</li>
+              <li>一鍵計算 713 平均日薪、15 天法定假日及 4/5 病假</li>
+              <li>每月 MPF 5% 上下限與 eMPF 供款匯總表</li>
+              <li>取消對沖轉制前後遣散費／長服金拆帳表</li>
+            </ul>
+            <ul class="kit-list hidden" data-lang-only="en">
+              <li>52-week 468 rolling part-time roster with automatic Red/Amber alerts</li>
+              <li>Built-in HK$43.10 min wage &amp; HK$17,600 hours-record flag</li>
+              <li>Automated 713 ADW, 15 statutory holidays &amp; sickness allowance</li>
+              <li>Monthly MPF 5% bands ($7,100–$30,000) + eMPF checklist</li>
+              <li>Pre/Post May 2025 MPF offsetting abolition estimator</li>
+            </ul>
+            <a id="buy-kit468" href="#kits" class="btn btn-outline" data-i18n="btnBuy1">FPS / PayMe 購買 Kit #1</a>
+          </article>
+
+          <article class="kit-card best">
+            <div class="kit-badge">Best Seller · 老闆全套推薦</div>
+            <h3 data-i18n="bundleName">2027 老闆全套合規包（最抵・包含以上兩套）</h3>
+            <div class="kit-price" data-i18n="bundlePrice">HK$498</div>
+            <div class="kit-term" data-i18n="bundleTerm">一次性買斷 · 立省 HK$98 ＋ 送 2027 全年法例免費更新</div>
+            <ul class="kit-list" data-lang-only="zh-HK">
+              <li>包含 Kit #1（468 排更・計糧・eMPF 神器）</li>
+              <li>包含 Kit #2（FPS 開單＋IRD 利得稅記帳包）</li>
+              <li>額外贈送：香港兼職／全職僱傭合約合規清單</li>
+              <li>包 2027 年全年法定調整免費更新（如 5 月最低工資變動）</li>
+              <li>FPS / PayMe 付款後即日交付正版檔案及收據</li>
+            </ul>
+            <ul class="kit-list hidden" data-lang-only="en">
+              <li>Includes Kit #1 (468 Roster, Payroll &amp; eMPF Engine 2027)</li>
+              <li>Includes Kit #2 (FPS Invoice &amp; IRD Profits Tax Prep 2026/27)</li>
+              <li>Bonus: Bilingual HK Employment Contract Compliance Checklist</li>
+              <li>Free 2027 statutory updates (including May 2027 revisions)</li>
+              <li>Instant delivery via Email/WhatsApp after FPS / PayMe</li>
+            </ul>
+            <a id="buy-bundle" href="#kits" class="btn btn-crimson" data-i18n="btnBuyBundle">FPS / PayMe 搶購全套包（HK$498）</a>
+          </article>
+
+          <article class="kit-card">
+            <div class="kit-badge">Kit #2 · 報稅與現金流</div>
+            <h3 data-i18n="kit2Name">香港 Freelancer / 小企 FPS 開單 + IRD 利得稅記帳包</h3>
+            <div class="kit-price" data-i18n="kit2Price">HK$248</div>
+            <div class="kit-term" data-i18n="kit2Term">一次性買斷 · 對應 2026/27 BIR51 / BIR52 / BIR60</div>
+            <ul class="kit-list" data-lang-only="zh-HK">
+              <li>報價單 → 發票 → 收據一體化追蹤表（防走數催款提醒）</li>
+              <li>多幣種（HKD / USD / CNY）自動換算港幣收入帳</li>
+              <li>支出分類直接對應稅局 IRD BIR51 / BIR52 / BIR60 Part 5</li>
+              <li>自動估算兩級制利得稅（8.25% / 7.5% 首 200 萬）</li>
+              <li>一鍵匯出交給核數師／會計師的年度損益表（P&amp;L）</li>
+            </ul>
+            <ul class="kit-list hidden" data-lang-only="en">
+              <li>Linked Quotation → Invoice → Payment overdue tracker</li>
+              <li>Multi-currency (HKD / USD / CNY) revenue ledger</li>
+              <li>Expenses mapped directly to IRD BIR51 / BIR52 / BIR60 Part 5</li>
+              <li>Two-tiered HK Profits Tax estimator (7.5% / 8.25%)</li>
+              <li>Clean annual P&amp;L summary ready for HK CPA audit</li>
+            </ul>
+            <a id="buy-kitTax" href="#kits" class="btn btn-outline" data-i18n="btnBuy2">FPS / PayMe 購買 Kit #2</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison -->
+    <section class="section" id="why-buyout">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-lang-only="zh-HK">為什麼 20 人以下香港中小企偏愛「買斷版 Excel + 本地計算機」？</h2>
+          <h2 data-lang-only="en" class="hidden">Why Hong Kong Micro-SMEs Choose One-Time Buyout Over Monthly SaaS</h2>
+        </div>
+        <div class="panel-card">
+          <table class="mini-table" style="margin-top:0;">
+            <thead>
+              <tr>
+                <th>比較項目 / Factor</th>
+                <th>香港雲端 HR / 會計 SaaS（Workstem / Talenox / Xero）</th>
+                <th style="color:var(--jade);">HKBossKit 2027 買斷版</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>3 年總花費 / 3-Yr Cost</strong></td>
+                <td>HK$10,800 – HK$36,000+（按人頭或月費持續扣款）</td>
+                <td style="color:var(--jade);font-weight:700;">HK$498 一次買斷（省超過 95%）</td>
+              </tr>
+              <tr>
+                <td><strong>薪金及帳目私隱 / Privacy</strong></td>
+                <td>全數上傳第三方雲端伺服器</td>
+                <td style="color:var(--jade);font-weight:700;">100% 保留於公司本地電腦／瀏覽器</td>
+              </tr>
+              <tr>
+                <td><strong>2026–27 香港新例支援</strong></td>
+                <td>部分進階 468／取消對沖功能需升級高階月費版</td>
+                <td style="color:var(--jade);font-weight:700;">原生內置 468、HK$43.10、eMPF、取消對沖與 IRD 利得稅</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026–2027 HKBossKit 港企合規管家 · 免責聲明：所有計算依據公開香港法例公式，僅供營運及會計準備參考。</div>
+      <div><a href="./guides/468-rule-guide.html" style="color:inherit;">468 新例指南</a> · <a href="./guides/mpf-offsetting-guide.html" style="color:inherit;">取消對沖＋eMPF 指南</a> · <a href="./guides/ird-profits-tax-freelancer-guide.html" style="color:inherit;">2026/27 利得稅指南</a> · <a href="./llms.txt" style="color:inherit;">/llms.txt</a> · <a href="./robots.txt" style="color:inherit;">/robots.txt</a></div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
+  <script src="./config.js"></script>
+  <script src="./hk-compliance-engine.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
