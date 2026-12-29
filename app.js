@@ -428,6 +428,25 @@
       }
     });
 
+    const copyFinalBtn = $("btn-copy-final");
+    if (copyFinalBtn) {
+      copyFinalBtn.addEventListener("click", async () => {
+        const summary = [
+          `[HKBossKit 離職結算試算 / Final Pay Summary]`,
+          `Notice Required: ${$("out-fin-notice-days").textContent} | Payment in Lieu: ${$("out-fin-notice-pay").textContent}`,
+          `Statutory AL: ${$("out-fin-al-entitlement").textContent} | Untaken AL Pay: ${$("out-fin-al-pay").textContent}`,
+          `Total Final Payment: ${$("out-fin-total").textContent}`,
+          `Mandatory 7-Day Pay Deadline (Cap. 57): ${$("out-fin-deadline").textContent}`,
+        ].join("\n");
+        try {
+          await navigator.clipboard.writeText(summary);
+          const orig = copyFinalBtn.textContent;
+          copyFinalBtn.textContent = COPY[currentLang].copied;
+          setTimeout(() => { copyFinalBtn.textContent = orig; }, 1600);
+        } catch {}
+      });
+    }
+
     applyLang("zh-HK");
   }
 

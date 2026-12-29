@@ -19,6 +19,9 @@
 - [HK Employer Tax Filing Deadlines (IR56B / IR56E / IR56F / IR56G / IR56M)](https://digitalyiu.github.io/hkbosskit-web/guides/hk-ir56b-ir56e-ir56f-ir56g-guide.html)
 - [2026/27 HK Freelancer & SME IRD Profits Tax Guide (BIR51/52/60)](https://digitalyiu.github.io/hkbosskit-web/guides/ird-profits-tax-freelancer-guide.html)
 - [HK Commercial Invoice Requirements, FPS QR & 7-Year Section 51C Recordkeeping](https://digitalyiu.github.io/hkbosskit-web/guides/hk-fps-invoice-requirements-guide.html)
+- [HK Severance Payment vs. Long Service Payment (2/3 × HK$22,500 Cap & MPF Offsetting Split)](https://digitalyiu.github.io/hkbosskit-web/guides/hk-severance-long-service-payment-guide.html)
+- [HK Rest Day (1 in 7 Days) & Meal Break Minimum Wage (HK$43.10) Guide](https://digitalyiu.github.io/hkbosskit-web/guides/hk-rest-day-meal-break-guide.html)
+- [2026/27 HK Business Registration Fee (HK$2,350) & Sole Proprietor vs. Ltd Profits Tax](https://digitalyiu.github.io/hkbosskit-web/guides/hk-sole-proprietor-br-profits-tax-2027.html)
 
 ## One-Time Buyout 2027 Excel Kits (No Monthly SaaS Fees)
 - Kit #1 (HK$348): HK 468 Roster, Payroll & eMPF Compliance Engine 2027
