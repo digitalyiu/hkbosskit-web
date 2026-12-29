@@ -27,6 +27,7 @@
       tab468: "① 468 滾動工時預警器",
       tabMpf: "② 713 / MPF / 取消對沖計算機",
       tabFps: "③ FPS 轉數快 QR 發票生成器",
+      tabFinal: "④ 離職結算・代通知金・年假折現",
       storeTitle: "2027 港企 Excel 買斷神器（一次性付款・零月費）",
       storeSub: "傳統香港 HR／會計雲端系統每年動輒 HK$3,600–$12,000。HKBossKit 一次買斷，100% 保留喺你部電腦，公式經自動化測試零錯誤。",
       kit1Name: "港企 468 排更・計糧・eMPF 神器 2027",
@@ -63,6 +64,7 @@
       tab468: "1. 468 Rolling Hours Checker",
       tabMpf: "2. 713 / MPF / Offsetting Calc",
       tabFps: "3. HK FPS QR Invoice Builder",
+      tabFinal: "4. Final Pay, Notice & Leave",
       storeTitle: "2027 Hong Kong Excel Buyout Kits (One-Time Payment · Zero Monthly Fee)",
       storeSub: "Cloud HK payroll/accounting apps cost HK$3,600–$12,000/yr forever. Buy once, keep 100% of sensitive payroll records offline, and save hours ahead of April 2027 IRD tax filing.",
       kit1Name: "HK 468 Roster, Payroll & eMPF Engine 2027",
@@ -115,6 +117,7 @@
     recalc468();
     recalcMpfOffsetting();
     recalcInvoice();
+    recalcFinalPay();
   }
 
   function wireBuyButtons() {
@@ -312,10 +315,50 @@
     }
   }
 
+  /* ---- Tool 4: Termination Final Pay, Notice & Annual Leave ---- */
+  function recalcFinalPay() {
+    if (!$("fin-stage")) return;
+    const isZh = currentLang === "zh-HK";
+    const res = eng.calculateTerminationFinalPay({
+      stage: $("fin-stage").value,
+      contractNoticeDays: Number($("fin-notice-days").value) || 0,
+      adw713: Number($("fin-adw").value) || 0,
+      amw713: Number($("fin-amw").value) || 0,
+      completedYears: Number($("fin-years").value) || 0,
+      untakenAnnualLeaveDays: Number($("fin-untaken-al").value) || 0,
+      outstandingWages: Number($("fin-wages").value) || 0,
+      terminationDate: $("fin-term-date").value || "2027-01-31",
+    });
+
+    $("out-fin-notice-days").textContent = res.useMonthlyFormula
+      ? isZh ? "1 個月（預設）" : "1 Month (Default)"
+      : `${res.requiredNoticeDays} ${isZh ? "日" : "days"}`;
+    $("out-fin-notice-pay").textContent = fmtHkd(res.paymentInLieuOfNotice);
+    $("out-fin-al-entitlement").textContent = `${res.statutoryAnnualLeaveDays} ${isZh ? "日/年" : "days/yr"}`;
+    $("out-fin-al-pay").textContent = fmtHkd(res.untakenLeavePay);
+    $("out-fin-total").textContent = fmtHkd(res.totalFinalPayment);
+    $("out-fin-deadline").textContent = res.finalPayDeadlineDate || "—";
+
+    const finBanner = $("banner-final");
+    if (res.stage === "probation_m1") {
+      finBanner.className = "status-banner status-safe";
+      finBanner.innerHTML = isZh
+        ? `<strong>🟢 試用期首個月內：法定通知期為 0 日（Cap. 57 s.6(3A)(a)）</strong><span>即使合約寫明通知期，首個月內任何一方終止合約均無須通知或代通知金；所有欠薪須於 <strong>${res.finalPayDeadlineDate}</strong> 或之前結清。</span>`
+        : `<strong>🟢 1st Month of Probation: 0 Days Notice Required (Cap. 57 s.6(3A)(a))</strong><span>Even if the contract specifies notice, neither party owes notice or payment in lieu during month 1. Clear all outstanding wages by <strong>${res.finalPayDeadlineDate}</strong>.</span>`;
+    } else {
+      finBanner.className = "status-banner status-warning";
+      finBanner.innerHTML = isZh
+        ? `<strong>🟠 法定 7 日尾糧死線：必須於 ${res.finalPayDeadlineDate} 或之前全數結清！</strong><span>故意無合理辯解逾期支付終止僱傭款項最高罰款 HK$350,000 及監禁 3 年；記得同時於離職前 1 個月提交 IR56F（離港則交 IR56G 並暫扣款項）。</span>`
+        : `<strong>🟠 Mandatory 7-Day Final Pay Deadline: Clear Full Settlement by ${res.finalPayDeadlineDate}!</strong><span>Wilful late payment carries up to HK$350,000 fine + 3 yrs imprisonment. Remember to file IRD Form IR56F (or IR56G + withhold pay if departing HK).</span>`;
+    }
+  }
+
   function switchTool(toolId) {
-    ["468", "mpf", "fps"].forEach((id) => {
-      $(`tab-btn-${id}`).classList.toggle("active", id === toolId);
-      $(`tool-panel-${id}`).classList.toggle("hidden", id !== toolId);
+    ["468", "mpf", "fps", "final"].forEach((id) => {
+      const btn = $(`tab-btn-${id}`);
+      const panel = $(`tool-panel-${id}`);
+      if (btn) btn.classList.toggle("active", id === toolId);
+      if (panel) panel.classList.toggle("hidden", id !== toolId);
     });
   }
 
@@ -323,8 +366,9 @@
     $("btn-lang-zh").addEventListener("click", () => applyLang("zh-HK"));
     $("btn-lang-en").addEventListener("click", () => applyLang("en"));
 
-    ["468", "mpf", "fps"].forEach((id) => {
-      $(`tab-btn-${id}`).addEventListener("click", () => switchTool(id));
+    ["468", "mpf", "fps", "final"].forEach((id) => {
+      const btn = $(`tab-btn-${id}`);
+      if (btn) btn.addEventListener("click", () => switchTool(id));
     });
 
     for (let i = 1; i <= 8; i++) {
@@ -354,6 +398,21 @@
       "inv-qty",
       "inv-rate",
     ].forEach((id) => $(id).addEventListener("input", recalcInvoice));
+
+    [
+      "fin-stage",
+      "fin-notice-days",
+      "fin-adw",
+      "fin-amw",
+      "fin-years",
+      "fin-untaken-al",
+      "fin-wages",
+      "fin-term-date",
+    ].forEach((id) => {
+      const el = $(id);
+      if (el) el.addEventListener("input", recalcFinalPay);
+      if (el && el.tagName === "SELECT") el.addEventListener("change", recalcFinalPay);
+    });
 
     $("btn-print-inv").addEventListener("click", () => window.print());
     $("btn-copy-fps").addEventListener("click", async () => {

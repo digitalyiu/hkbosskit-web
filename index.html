@@ -101,6 +101,7 @@
           <button type="button" id="tab-btn-468" class="tool-tab active" data-i18n="tab468">① 468 滾動工時預警器</button>
           <button type="button" id="tab-btn-mpf" class="tool-tab" data-i18n="tabMpf">② 713 / MPF / 取消對沖計算機</button>
           <button type="button" id="tab-btn-fps" class="tool-tab" data-i18n="tabFps">③ FPS 轉數快 QR 發票生成器</button>
+          <button type="button" id="tab-btn-final" class="tool-tab" data-i18n="tabFinal">④ 離職結算・代通知金・年假折現</button>
         </div>
 
         <!-- TOOL 1: 468 Rolling Checker -->
@@ -295,6 +296,89 @@
             </div>
           </div>
         </div>
+
+        <!-- TOOL 4: Termination Final Pay, Notice & Annual Leave Calculator -->
+        <div id="tool-panel-final" class="panel-card hidden">
+          <div class="panel-head">
+            <h2 data-lang-only="zh-HK">香港離職結算・試用期代通知金・年假折現計算機（2027 版）</h2>
+            <h2 data-lang-only="en" class="hidden">HK Final Pay, Payment in Lieu of Notice &amp; Annual Leave Calculator</h2>
+            <span class="panel-note">Cap. 57 s.6–7 · 713 ADW · 7-Day Final Pay Rule</span>
+          </div>
+
+          <div id="banner-final" class="status-banner status-warning"></div>
+
+          <div class="grid-2">
+            <div>
+              <div class="field">
+                <label for="fin-stage">受僱階段 / Employment Stage</label>
+                <select id="fin-stage">
+                  <option value="probation_m1">試用期首個月內 / 1st Month of Probation (0d)</option>
+                  <option value="probation_after_m1">試用期首個月後 / Probation After Month 1 (≥7d)</option>
+                  <option value="confirmed" selected>已過試用期／正式員工 / Confirmed Employee</option>
+                </select>
+              </div>
+              <div class="grid-2" style="gap:10px;">
+                <div class="field">
+                  <label for="fin-notice-days">合約通知期（日；0＝預設1個月）/ Notice Days</label>
+                  <input id="fin-notice-days" type="number" min="0" max="180" value="30" />
+                </div>
+                <div class="field">
+                  <label for="fin-years">已服務完整年資 / Completed Years</label>
+                  <input id="fin-years" type="number" min="0" max="40" value="3" />
+                </div>
+                <div class="field">
+                  <label for="fin-adw">713 每日平均工資 ADW (HK$)</label>
+                  <input id="fin-adw" type="number" min="0" step="10" value="650" />
+                </div>
+                <div class="field">
+                  <label for="fin-amw">713 每月平均工資 AMW (HK$)</label>
+                  <input id="fin-amw" type="number" min="0" step="500" value="19500" />
+                </div>
+                <div class="field">
+                  <label for="fin-untaken-al">未放法定年假日數 / Untaken AL Days</label>
+                  <input id="fin-untaken-al" type="number" min="0" step="0.5" value="5" />
+                </div>
+                <div class="field">
+                  <label for="fin-wages">未發放最後一期工資 / Outstanding Wages (HK$)</label>
+                  <input id="fin-wages" type="number" min="0" step="500" value="12000" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="fin-term-date">最後工作日 / Termination Date</label>
+                <input id="fin-term-date" type="date" value="2027-01-31" />
+              </div>
+            </div>
+
+            <div>
+              <div class="grid-2" style="gap:12px;">
+                <div class="kpi-box">
+                  <div class="kpi-lbl">法定所需通知期 / Required Notice</div>
+                  <div id="out-fin-notice-days" class="kpi-val">—</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-lbl">代通知金 / Payment in Lieu</div>
+                  <div id="out-fin-notice-pay" class="kpi-val">—</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-lbl">法定有薪年假上限 / Statutory AL</div>
+                  <div id="out-fin-al-entitlement" class="kpi-val">—</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-lbl">未放年假折現 / Untaken AL Pay</div>
+                  <div id="out-fin-al-pay" class="kpi-val">—</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-lbl">離職總結算金額 / Total Final Pay</div>
+                  <div id="out-fin-total" class="kpi-val" style="color:var(--jade);">—</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-lbl">法定 7 日出糧死線 / 7-Day Deadline</div>
+                  <div id="out-fin-deadline" class="kpi-val" style="color:var(--crimson);">—</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -413,12 +497,44 @@
         </div>
       </div>
     </section>
+
+    <!-- 2027 HK Compliance Guides Hub (10 Verified Guides) -->
+    <section class="section section-wash" id="guides">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-lang-only="zh-HK">2027 香港老闆及 HR 實戰合規指南庫（10 篇官方核對懶人包）</h2>
+          <h2 data-lang-only="en" class="hidden">2027 Hong Kong SME Compliance &amp; Tax Guides Library (10 Verified Guides)</h2>
+        </div>
+        <div class="grid-2" style="gap:14px;">
+          <div class="panel-card" style="padding:18px;">
+            <h3 style="margin-top:0;">勞工法例與計糧合規 (Employment Ordinance Cap. 57)</h3>
+            <ul style="line-height:1.9;padding-left:18px;">
+              <li><a href="./guides/468-rule-guide.html">468 / 417 連續性合約新例完全指南（2026.01.18 生效）</a></li>
+              <li><a href="./guides/713-adw-min-wage-guide.html">713 每日平均工資（ADW）＋ HK$43.10 最低工資與 $17,600 門檻</a></li>
+              <li><a href="./guides/2027-hk-statutory-holidays-guide.html">2027 香港 15 天法定假日（勞工假）官方一覽＋初二補假</a></li>
+              <li><a href="./guides/hk-annual-leave-sick-leave-guide.html">法定有薪年假（7–14 日）＋ 4/5 疾病津貼計法</a></li>
+              <li><a href="./guides/hk-probation-notice-period-guide.html">試用期通知期、代通知金（713）及離職 7 日出糧死線</a></li>
+              <li><a href="./guides/hk-maternity-paternity-leave-guide.html">14 週產假（第 11–14 週政府發還上限 HK$80,000）及 5 日侍產假</a></li>
+            </ul>
+          </div>
+          <div class="panel-card" style="padding:18px;">
+            <h3 style="margin-top:0;">強積金、稅務與 FPS 開單 (eMPF / IRD / FPS)</h3>
+            <ul style="line-height:1.9;padding-left:18px;">
+              <li><a href="./guides/mpf-offsetting-guide.html">取消強積金對沖拆帳（2025.05.01 轉制）＋ eMPF 供款須知</a></li>
+              <li><a href="./guides/hk-ir56b-ir56e-ir56f-ir56g-guide.html">2027 僱主報稅表 IR56B / IR56E / IR56F / IR56G / IR56M 死線</a></li>
+              <li><a href="./guides/ird-profits-tax-freelancer-guide.html">2026/27 香港 Freelancer / 小企 IRD 利得稅（BIR51/52/60）指南</a></li>
+              <li><a href="./guides/hk-fps-invoice-requirements-guide.html">香港商業發票 8 大必備欄位、FPS QR 收款及 7 年留底規定</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="container footer-inner">
       <div>© 2026–2027 HKBossKit 港企合規管家 · 免責聲明：所有計算依據公開香港法例公式，僅供營運及會計準備參考。</div>
-      <div><a href="./guides/2027-hk-statutory-holidays-guide.html" style="color:inherit;">2027 法定假日(15日)</a> · <a href="./guides/hk-annual-leave-sick-leave-guide.html" style="color:inherit;">年假(7–14日)＋病假4/5</a> · <a href="./guides/hk-probation-notice-period-guide.html" style="color:inherit;">試用期通知期＋代通知金</a> · <a href="./guides/468-rule-guide.html" style="color:inherit;">468 新例</a> · <a href="./guides/713-adw-min-wage-guide.html" style="color:inherit;">713 日薪</a> · <a href="./guides/mpf-offsetting-guide.html" style="color:inherit;">取消對沖＋eMPF</a> · <a href="./guides/ird-profits-tax-freelancer-guide.html" style="color:inherit;">2026/27 利得稅</a></div>
+      <div><a href="#guides" style="color:inherit;">全部 10 篇 2027 合規指南</a> · <a href="./guides/2027-hk-statutory-holidays-guide.html" style="color:inherit;">2027 法定假日</a> · <a href="./guides/468-rule-guide.html" style="color:inherit;">468 新例</a> · <a href="./guides/hk-ir56b-ir56e-ir56f-ir56g-guide.html" style="color:inherit;">IR56B/E/F/G</a> · <a href="./guides/mpf-offsetting-guide.html" style="color:inherit;">取消對沖＋eMPF</a> · <a href="./llms.txt" style="color:inherit;">/llms.txt</a></div>
     </div>
   </footer>
 

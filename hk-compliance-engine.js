@@ -310,6 +310,81 @@
     return withoutCrc + checksum;
   }
 
+  /**
+   * 5) HK Termination Final Pay, Notice Period (Cap. 57 s.6-7), Statutory Annual Leave (7-14d) & 7-Day Deadline
+   */
+  function getStatutoryAnnualLeaveDays(completedYears) {
+    const yrs = Math.floor(Math.max(0, Number(completedYears) || 0));
+    if (yrs < 1) return 0;
+    if (yrs <= 2) return 7;
+    return Math.min(14, 7 + (yrs - 2));
+  }
+
+  function addCalendarDays(isoDate, days) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(isoDate || "").trim());
+    if (!m) return null;
+    const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
+    d.setUTCDate(d.getUTCDate() + days);
+    const yyyy = d.getUTCFullYear();
+    const mm = String(d.getUTCMonth() + 1).padStart(2, "0");
+    const dd = String(d.getUTCDate()).padStart(2, "0");
+    return `${yyyy}-${mm}-${dd}`;
+  }
+
+  function calculateTerminationFinalPay(input) {
+    const stage = input.stage || "confirmed"; // "probation_m1" | "probation_after_m1" | "confirmed"
+    const contractNoticeDays = Math.max(0, Number(input.contractNoticeDays) || 0);
+    const adw713 = Math.max(0, Number(input.adw713) || 0);
+    const amw713 = Math.max(0, Number(input.amw713 ?? adw713 * 30) || 0);
+    const completedYears = Math.max(0, Number(input.completedYears) || 0);
+    const untakenAnnualLeaveDays = Math.max(0, Number(input.untakenAnnualLeaveDays) || 0);
+    const outstandingWages = Math.max(0, Number(input.outstandingWages) || 0);
+    const terminationDate = input.terminationDate || "2027-01-31";
+
+    let requiredNoticeDays = 0;
+    let useMonthlyFormula = false;
+
+    if (stage === "probation_m1") {
+      // Cap. 57 s.6(3)(a) & s.6(3A)(a): 0 days notice during 1st month of probation even if contract states otherwise
+      requiredNoticeDays = 0;
+    } else if (stage === "probation_after_m1") {
+      requiredNoticeDays = Math.max(7, contractNoticeDays || 7);
+    } else {
+      if (contractNoticeDays > 0) {
+        requiredNoticeDays = Math.max(7, contractNoticeDays);
+      } else {
+        requiredNoticeDays = 30;
+        useMonthlyFormula = true;
+      }
+    }
+
+    const paymentInLieuOfNotice =
+      requiredNoticeDays === 0
+        ? 0
+        : useMonthlyFormula
+        ? round2(amw713)
+        : round2(adw713 * requiredNoticeDays);
+
+    const statutoryAnnualLeaveDays = getStatutoryAnnualLeaveDays(completedYears);
+    const untakenLeavePay = round2(adw713 * untakenAnnualLeaveDays);
+    const totalFinalPayment = round2(outstandingWages + paymentInLieuOfNotice + untakenLeavePay);
+    const finalPayDeadlineDate = addCalendarDays(terminationDate, 7);
+
+    return {
+      stage,
+      requiredNoticeDays,
+      useMonthlyFormula,
+      paymentInLieuOfNotice,
+      statutoryAnnualLeaveDays,
+      untakenAnnualLeaveDays,
+      untakenLeavePay,
+      outstandingWages: round2(outstandingWages),
+      totalFinalPayment,
+      terminationDate,
+      finalPayDeadlineDate,
+    };
+  }
+
   return {
     CONSTANTS_2026_27,
     round2,
@@ -318,5 +393,8 @@
     calculateOffsettingLspSp,
     crc16Ccitt,
     buildFpsEmvQrPayload,
+    getStatutoryAnnualLeaveDays,
+    calculateTerminationFinalPay,
   };
 });
+

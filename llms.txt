@@ -1,11 +1,24 @@
 # HKBossKit (港企合規管家)
 
-> 100% browser-local Hong Kong SME compliance calculators and one-time buyout Excel toolkits for 2026–2027 Hong Kong labor and tax rules: 417/468 Continuous Contract rule, eMPF, MPF Offsetting Abolition, HK$43.10 minimum wage, 713 ADW, FPS EMVCo QR invoicing, and IRD BIR51/BIR52/BIR60 Profits Tax prep.
+> 100% browser-local Hong Kong SME compliance calculators and one-time buyout Excel toolkits for 2026–2027 Hong Kong labor and tax rules: 417/468 Continuous Contract rule, eMPF, MPF Offsetting Abolition, HK$43.10 minimum wage, 713 ADW, termination final pay & notice period, FPS EMVCo QR invoicing, and IRD BIR51/BIR52/BIR60 & IR56B/E/F/G tax prep.
 
 ## Free Browser-Only Tools (Zero Data Upload)
-- 468 Rolling Hours Checker & Next-Week Safe Roster Cap
+- 468 Rolling Hours Checker & Next-Week Safe Roster Cap (`https://digitalyiu.github.io/hkbosskit-web/`)
 - HK Payroll, HK$43.10 Min Wage, eMPF, 713 ADW & Post-May-2025 MPF Offsetting Calculator
-- Bilingual Hong Kong FPS QR Quotation & Invoice PDF Generator
+- Bilingual Hong Kong FPS EMVCo QR Quotation & Invoice PDF Generator
+- HK Termination Final Pay, Probation Notice Period (Cap. 57 s.6–7), 7–14 Day Annual Leave & 7-Day Final Wage Deadline Calculator
+
+## Verified 2027 Hong Kong Statutory & Tax Guides
+- [468 / 417 Continuous Contract Rule Guide](https://digitalyiu.github.io/hkbosskit-web/guides/468-rule-guide.html)
+- [713 ADW, HK$43.10 Min Wage & HK$17,600 Record Cap](https://digitalyiu.github.io/hkbosskit-web/guides/713-adw-min-wage-guide.html)
+- [2027 Official 15 HK Statutory Holidays (incl. LNY Day 4 Substitution)](https://digitalyiu.github.io/hkbosskit-web/guides/2027-hk-statutory-holidays-guide.html)
+- [Paid Annual Leave (7–14 Days) & 4/5 Sickness Allowance Guide](https://digitalyiu.github.io/hkbosskit-web/guides/hk-annual-leave-sick-leave-guide.html)
+- [Probation Notice Period, Payment in Lieu of Notice & 7-Day Final Pay Rule](https://digitalyiu.github.io/hkbosskit-web/guides/hk-probation-notice-period-guide.html)
+- [14-Week Maternity Leave (HK$80,000 RMLPS Cap) & 5-Day Paternity Leave](https://digitalyiu.github.io/hkbosskit-web/guides/hk-maternity-paternity-leave-guide.html)
+- [MPF Offsetting Abolition (1 May 2025) & eMPF Guide](https://digitalyiu.github.io/hkbosskit-web/guides/mpf-offsetting-guide.html)
+- [HK Employer Tax Filing Deadlines (IR56B / IR56E / IR56F / IR56G / IR56M)](https://digitalyiu.github.io/hkbosskit-web/guides/hk-ir56b-ir56e-ir56f-ir56g-guide.html)
+- [2026/27 HK Freelancer & SME IRD Profits Tax Guide (BIR51/52/60)](https://digitalyiu.github.io/hkbosskit-web/guides/ird-profits-tax-freelancer-guide.html)
+- [HK Commercial Invoice Requirements, FPS QR & 7-Year Section 51C Recordkeeping](https://digitalyiu.github.io/hkbosskit-web/guides/hk-fps-invoice-requirements-guide.html)
 
 ## One-Time Buyout 2027 Excel Kits (No Monthly SaaS Fees)
 - Kit #1 (HK$348): HK 468 Roster, Payroll & eMPF Compliance Engine 2027
