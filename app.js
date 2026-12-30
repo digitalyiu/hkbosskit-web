@@ -447,6 +447,51 @@
       });
     }
 
+    const copy468Btn = $("btn-copy-468");
+    if (copy468Btn) {
+      copy468Btn.addEventListener("click", async () => {
+        const isZh = currentLang === "zh-HK";
+        const statusTitle = $("banner-468").querySelector("strong")?.textContent || "";
+        const summary = isZh
+          ? [
+              `[HKBossKit 468 排更合規檢查]`,
+              statusTitle,
+              `最高 4 週累計：${$("kpi-468-peak").textContent} | 最近 3 週：${$("kpi-468-last3").textContent}`,
+              `下週安全排更上限：${$("kpi-468-safe").textContent}`,
+              `免費 468 本地計算機：https://digitalyiu.github.io/hkbosskit-web/`,
+            ].join("\n")
+          : [
+              `[HKBossKit 468 Continuous Contract Check]`,
+              statusTitle,
+              `Peak 4-Wk Sum: ${$("kpi-468-peak").textContent} | Last 3 Wks: ${$("kpi-468-last3").textContent}`,
+              `Next-Week Safe Cap: ${$("kpi-468-safe").textContent}`,
+              `Free Local Calculator: https://digitalyiu.github.io/hkbosskit-web/`,
+            ].join("\n");
+        try {
+          await navigator.clipboard.writeText(summary);
+          const orig = copy468Btn.textContent;
+          copy468Btn.textContent = COPY[currentLang].copied;
+          setTimeout(() => { copy468Btn.textContent = orig; }, 1600);
+        } catch {}
+      });
+    }
+
+    const guideSearch = $("hk-guide-search");
+    if (guideSearch) {
+      guideSearch.addEventListener("input", () => {
+        const q = (guideSearch.value || "").trim().toLowerCase();
+        const items = document.querySelectorAll("#guides li");
+        let shown = 0;
+        items.forEach((li) => {
+          const match = !q || li.textContent.toLowerCase().includes(q);
+          li.style.display = match ? "" : "none";
+          if (match) shown += 1;
+        });
+        const countEl = $("hk-guide-count");
+        if (countEl) countEl.textContent = `${shown} / ${items.length}`;
+      });
+    }
+
     applyLang("zh-HK");
   }
 
