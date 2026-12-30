@@ -22,8 +22,10 @@
 - [HK Severance Payment vs. Long Service Payment (2/3 × HK$22,500 Cap & MPF Offsetting Split)](https://digitalyiu.github.io/hkbosskit-web/guides/hk-severance-long-service-payment-guide.html)
 - [HK Rest Day (1 in 7 Days) & Meal Break Minimum Wage (HK$43.10) Guide](https://digitalyiu.github.io/hkbosskit-web/guides/hk-rest-day-meal-break-guide.html)
 - [2026/27 HK Business Registration Fee (HK$2,350) & Sole Proprietor vs. Ltd Profits Tax](https://digitalyiu.github.io/hkbosskit-web/guides/hk-sole-proprietor-br-profits-tax-2027.html)
+- [HK End-of-Year Payment (Double Pay / 13th Month) vs. Discretionary Bonus (Cap. 57 Ch. 8)](https://digitalyiu.github.io/hkbosskit-web/guides/hk-end-of-year-payment-double-pay-guide.html)
+- [2027 HK eMPF Employer Onboarding Checklist (10th-Day Deadline, 60-Day Enrolment & 5% Surcharge)](https://digitalyiu.github.io/hkbosskit-web/guides/hk-empf-employer-onboarding-checklist-2027.html)
 
 ## One-Time Buyout 2027 Excel Kits (No Monthly SaaS Fees)
-- Kit #1 (HK$348): HK 468 Roster, Payroll & eMPF Compliance Engine 2027
+- Kit #1 (HK$348): HK 468 Roster, Payroll, eMPF & Final Pay/Annual Leave 5-Sheet Engine 2027
 - Kit #2 (HK$248): HK Freelancer & Small Business FPS Invoice + IRD Profits Tax Prep Pack 2026/27
 - Bundle (HK$498): Complete 2027 HK Boss Compliance Bundle (Both Kits + 1-Year Statutory Updates)

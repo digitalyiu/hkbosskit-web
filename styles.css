@@ -416,6 +416,13 @@ footer { padding: 36px 0; font-size: 13px; color: var(--muted); }
 @media (max-width: 600px) {
   .grid-3, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .panel-card { padding: 18px; }
+  .tool-tabs { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 6px; }
+  .tool-tab { flex: 0 0 auto; white-space: nowrap; }
+  .mini-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .kpi-val { font-size: 18px; }
+  .kit-card .btn, .panel-card .btn { width: 100%; justify-content: center; text-align: center; }
+  .inv-top, .inv-footer { flex-direction: column; align-items: flex-start; }
+  .inv-meta { text-align: left; }
 }
 @media print {
   .site-header, .hero, .tool-tabs, .no-print, .section, footer { display: none !important; }
