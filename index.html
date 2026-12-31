@@ -396,6 +396,88 @@
           <p data-i18n="storeSub">傳統香港 HR／會計雲端系統每年動輒 HK$3,600–$12,000。HKBossKit 一次買斷，100% 保留喺你部電腦，公式經自動化測試零錯誤。</p>
         </div>
 
+        <!-- Interactive Visual Proof: Inside the 2027 Paid Excel Workbooks -->
+        <div class="xlsx-preview" aria-label="Interactive preview of paid 2027 HKBossKit Excel sheets">
+          <div class="xlsx-chrome">
+            <span>📊 實物介面預覽 / Inside the 2027 Excel Kits — 黃格輸入數字，全自動公式出結果（Microsoft Excel &amp; Google Sheets 通用）</span>
+            <span class="mono">Zero Macros · 100% Offline</span>
+          </div>
+          <div class="xlsx-formula-bar">
+            <span class="xlsx-fx">fx</span>
+            <span id="xlsx-formula-text">=IF(OR(K5&gt;=68,MIN(C5:F5)&gt;=17),"RED: 已觸發468",IF(K5&gt;=56,"AMBER: 逼近68h","GREEN: 安全"))</span>
+          </div>
+
+          <!-- Sheet Preview 1: 468 Roster -->
+          <div id="xlsx-sheet-468" class="xlsx-grid-wrap">
+            <table class="xlsx-table">
+              <thead>
+                <tr><th>員工姓名 Staff</th><th>職位</th><th>W1</th><th>W2</th><th>W3</th><th>W4</th><th>最高4週工時</th><th>468 合規預警狀態</th><th>下週安全上限</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="cell-in">陳小明 Chan</td><td class="cell-in">兼職侍應</td><td class="cell-in mono">14</td><td class="cell-in mono">18</td><td class="cell-in mono">16</td><td class="cell-in mono">15</td><td class="mono">65</td><td class="cell-amb">AMBER: 逼近68h</td><td class="mono cell-tot">20h</td></tr>
+                <tr><td class="cell-in">李美玲 Lee</td><td class="cell-in">兼職收銀</td><td class="cell-in mono">20</td><td class="cell-in mono">20</td><td class="cell-in mono">18</td><td class="cell-in mono">10</td><td class="mono">68</td><td class="cell-red">RED: 已觸發468</td><td class="mono cell-tot">22h</td></tr>
+                <tr><td class="cell-in">張志強 Cheung</td><td class="cell-in">兼職導師</td><td class="cell-in mono">12</td><td class="cell-in mono">10</td><td class="cell-in mono">14</td><td class="cell-in mono">12</td><td class="mono">50</td><td class="cell-grn">GREEN: 安全</td><td class="mono cell-tot">32h</td></tr>
+                <tr><td class="cell-in">王嘉欣 Wong</td><td class="cell-in">兼職店員</td><td class="cell-in mono">17</td><td class="cell-in mono">17</td><td class="cell-in mono">17</td><td class="cell-in mono">17</td><td class="mono">68</td><td class="cell-red">RED: 已觸發468</td><td class="mono cell-tot">26h</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Sheet Preview 2: Payroll & eMPF -->
+          <div id="xlsx-sheet-mpf" class="xlsx-grid-wrap hidden">
+            <table class="xlsx-table">
+              <thead>
+                <tr><th>員工姓名 Staff</th><th>總工時</th><th>月薪 Gross</th><th>折算時薪</th><th>最低工資 ($43.10)</th><th>工時備存 ($17,600)</th><th>僱主 MPF 5%</th><th>僱員 MPF</th><th>實出糧 Net</th><th>逾期 5% 罰款</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="cell-in">陳小明 Chan</td><td class="cell-in mono">160</td><td class="cell-in mono">$14,500</td><td class="mono">$90.63</td><td class="cell-grn">合規 OK</td><td>必須記錄工時</td><td class="mono">$725.00</td><td class="mono">$725.00</td><td class="mono">$13,775.00</td><td class="mono">$72.50</td></tr>
+                <tr><td class="cell-in">李美玲 Lee</td><td class="cell-in mono">110</td><td class="cell-in mono">$6,600</td><td class="mono">$60.00</td><td class="cell-grn">合規 OK</td><td>必須記錄工時</td><td class="mono">$330.00</td><td class="mono">$0.00</td><td class="mono">$6,600.00</td><td class="mono">$16.50</td></tr>
+                <tr><td class="cell-in">王嘉欣 Wong</td><td class="cell-in mono">180</td><td class="cell-in mono">$35,000</td><td class="mono">$194.44</td><td class="cell-grn">合規 OK</td><td>豁免</td><td class="mono">$1,500.00</td><td class="mono">$1,500.00</td><td class="mono">$33,500.00</td><td class="mono">$150.00</td></tr>
+                <tr class="cell-tot"><td>本月總計 Monthly Total</td><td class="mono">626</td><td class="mono">$78,100</td><td>—</td><td>—</td><td>—</td><td class="mono">$3,655.00</td><td class="mono">$3,325.00</td><td class="mono">$74,775.00</td><td class="mono">$349.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Sheet Preview 3: NEW Sheet 5 Final Pay & Annual Leave -->
+          <div id="xlsx-sheet-final" class="xlsx-grid-wrap hidden">
+            <table class="xlsx-table">
+              <thead>
+                <tr><th>離職結算項目 Item (Cap. 57)</th><th>數值 / 金額</th><th>自動連結公式 / 香港法例備註</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>A1. 受僱年資 Years of Service</td><td class="cell-in mono">3.5 年</td><td>輸入完整及按比例年資</td></tr>
+                <tr><td>A4. 離職時未放法定年假 Untaken AL</td><td class="cell-in mono">4.5 日</td><td>按 713 平均日薪折算現金</td></tr>
+                <tr><td>→ 引用 713 平均日薪 (ADW)</td><td class="mono">$591.78</td><td>自動連結 <span class="mono">'04_713日薪及取消對沖'!B7</span></td></tr>
+                <tr><td>→ 該年資法定有薪年假上限</td><td class="mono">8 日</td><td>Cap. 57：第1-2年7日，第3年起每年+1日，上限14日</td></tr>
+                <tr><td>→ 代通知金 + 未放年假折現</td><td class="mono">$20,416.41</td><td>30日代通知金 ($17,753.40) + 4.5日年假 ($2,663.01)</td></tr>
+                <tr class="cell-tot"><td>→ 離職最終應付總額 Total Final Pay</td><td class="mono">$32,416.41</td><td class="cell-red">法定 7 日內發放（逾期最高罰 HK$350,000 + 監禁 3 年）</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Sheet Preview 4: Kit #2 IRD Profits Tax P&L -->
+          <div id="xlsx-sheet-ird" class="xlsx-grid-wrap hidden">
+            <table class="xlsx-table">
+              <thead>
+                <tr><th>Kit #2 損益表項目 P&amp;L Line (2026/27)</th><th>港幣金額 HKD</th><th>對應香港稅局 IRD 報表</th></tr>
+              </thead>
+              <tbody>
+                <tr class="cell-tot"><td>營業總額 Gross Revenue (HKD/USD/CNY 自動換算)</td><td class="mono">$81,420.00</td><td>自動連結 <span class="mono">'01_收入及發票追蹤'!G9</span> → BIR51/52/60</td></tr>
+                <tr><td>營運總支出 Total Operating Expenses (5大IRD分類)</td><td class="mono">$25,050.00</td><td>SUMIF 自動加總租金、軟件、廣告、核數、設備</td></tr>
+                <tr class="cell-tot"><td>應評稅利潤 Assessable Net Profit</td><td class="mono">$56,370.00</td><td>直接交給會計師／自行填報 BIR60 Part 5</td></tr>
+                <tr><td>估算利得稅 — 獨資無限公司 / Freelancer (7.5%)</td><td class="mono cell-grn">$4,227.75</td><td>首 200 萬 7.5% 兩級制（未計一次性稅務寬減）</td></tr>
+                <tr><td>估算利得稅 — 有限公司 Ltd (8.25%)</td><td class="mono">$4,650.53</td><td>首 200 萬 8.25% 兩級制</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="xlsx-tabs" role="tablist" aria-label="Excel Workbook Preview Tabs">
+            <button type="button" class="xlsx-tab active" data-sheet="468" data-fx='=IF(OR(K5>=68,MIN(C5:F5)>=17),"RED: 已觸發468",IF(K5>=56,"AMBER: 逼近68h","GREEN: 安全"))'>Kit #1: 02_468兼職排更預警</button>
+            <button type="button" class="xlsx-tab" data-sheet="mpf" data-fx='=IF(C5<7100,0,ROUND(MIN(C5*0.05,1500),2))'>Kit #1: 03_每月計糧及eMPF</button>
+            <button type="button" class="xlsx-tab" data-sheet="final" data-fx="=IF(B4<1,0,MIN(14,7+MAX(0,INT(B4)-2)))  |  ADW='04_713日薪及取消對沖'!B7">Kit #1: 05_離職結算及年假 (NEW)</button>
+            <button type="button" class="xlsx-tab" data-sheet="ird" data-fx='=ROUND(IF(B11<=0,0,MIN(B11,2000000)*0.075+MAX(0,B11-2000000)*0.15),2)'>Kit #2: 03_利得稅損益表_P&amp;L</button>
+          </div>
+        </div>
+
         <div class="kit-grid">
           <article class="kit-card">
             <div class="kit-badge">Kit #1 · HR &amp; 兼職排更</div>

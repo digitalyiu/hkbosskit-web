@@ -492,6 +492,22 @@
       });
     }
 
+    const xlsxTabs = document.querySelectorAll(".xlsx-tab");
+    if (xlsxTabs.length) {
+      xlsxTabs.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const target = btn.getAttribute("data-sheet");
+          xlsxTabs.forEach((b) => b.classList.toggle("active", b === btn));
+          ["468", "mpf", "final", "ird"].forEach((k) => {
+            const pane = $(`xlsx-sheet-${k}`);
+            if (pane) pane.classList.toggle("hidden", k !== target);
+          });
+          const fxEl = $("xlsx-formula-text");
+          if (fxEl && btn.getAttribute("data-fx")) fxEl.textContent = btn.getAttribute("data-fx");
+        });
+      });
+    }
+
     applyLang("zh-HK");
   }
 
