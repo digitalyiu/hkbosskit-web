@@ -27,7 +27,8 @@
         "offers": [
           { "@type": "Offer", "name": "HK 468 Roster, Payroll & eMPF Engine 2027", "priceCurrency": "HKD", "price": "348" },
           { "@type": "Offer", "name": "HK FPS Invoice & IRD Profits Tax Kit 2026/27", "priceCurrency": "HKD", "price": "248" },
-          { "@type": "Offer", "name": "2027 Complete HK Boss Bundle", "priceCurrency": "HKD", "price": "498" }
+          { "@type": "Offer", "name": "2027 Complete HK Boss Bundle", "priceCurrency": "HKD", "price": "498" },
+          { "@type": "Offer", "name": "Done-For-You HK 468 Roster & eMPF Setup Service (Pilot)", "priceCurrency": "HKD", "price": "1680" }
         ]
       },
       {
@@ -64,8 +65,8 @@
       </a>
       <nav class="nav" aria-label="Main navigation">
         <a href="#tools" data-i18n="navTools">免費合規工具</a>
-        <a href="#kits" data-i18n="navKits">2027 Excel 買斷包</a>
-        <a href="#why-buyout" data-i18n="navCompare">點解唔用月費 SaaS</a>
+        <a href="#kits" data-i18n="navKits">Excel 買斷包及代砌</a>
+        <a href="#about" data-i18n="navCompare">關於團隊</a>
       </nav>
       <div class="header-right">
         <div class="lang-switch" role="group" aria-label="Language switch">
@@ -80,15 +81,15 @@
   <main id="top">
     <section class="hero">
       <div class="container">
-        <p class="eyebrow" data-i18n="eyebrow">2026–2027 香港最新勞工及稅務法例 · 100% 瀏覽器本地運算・資料零上傳</p>
-        <h1 data-i18n="heroTitle">唔使月月俾幾百蚊買 HR 軟件。一個瀏覽器 + Excel 搞掂 468、eMPF、取消對沖同 FPS 開單。</h1>
+        <p class="eyebrow" data-i18n="eyebrow">468 連續性合約實施將滿一週年 · 100% 瀏覽器本地運算・資料零上傳</p>
+        <h1 data-i18n="heroTitle">468 實施將滿一週年：你公司嘅兼職更表有冇無意中招？一個瀏覽器 + Excel 搞掂 468、eMPF 同離職結算。</h1>
         <p class="hero-sub" data-i18n="heroSub">
-          專為香港小店、餐飲、零售、補習社、診所及 Freelancer 而設：即時檢查 2026 年 1 月生效嘅「468 連續性合約」、HK$43.10 最低工資、eMPF 供款、取消強積金對沖拆帳，仲有免費 FPS 轉數快 QR 報價單／發票 PDF 生成器。
+          專為香港小店、餐飲、零售、補習社、診所及 Freelancer 而設：即時自檢已生效近一年嘅「468 連續性合約」、HK$43.10 最低工資、全港 eMPF 供款、取消強積金對沖拆帳，仲有免費 FPS 轉數快 QR 報價單／發票 PDF 生成器。
         </p>
         <div class="hero-meta">
-          <span data-i18n="meta1">✓ 468 新例（2026.01.18 生效）</span>
-          <span data-i18n="meta2">✓ 最低工資 HK$43.10（2026.05.01 生效）</span>
-          <span data-i18n="meta3">✓ eMPF + 取消對沖分拆</span>
+          <span data-i18n="meta1">✓ 468 一週年合規自檢（2026.01.18 起生效）</span>
+          <span data-i18n="meta2">✓ 最低工資 HK$43.10（2026.05.01 起生效）</span>
+          <span data-i18n="meta3">✓ 全港 eMPF + 取消對沖分拆</span>
           <span data-i18n="meta4">✓ 零伺服器上傳・私隱 100% 本地</span>
         </div>
       </div>
@@ -385,6 +386,23 @@
             </div>
           </div>
         </div>
+
+        <!-- Lead Magnet Email Capture (Owned Audience) -->
+        <div id="lead-capture" class="panel-card no-print" style="margin-top:20px;background:var(--wash);border:1px solid var(--border-strong);padding:20px 24px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
+            <div style="flex:1;min-width:250px;">
+              <strong style="color:var(--navy);font-size:16px;" data-lang-only="zh-HK">📩 免費電郵領取《2027 港企 468 ＋ eMPF ＋ 雙糧合規紅線清單》</strong>
+              <strong style="color:var(--navy);font-size:16px;" data-lang-only="en" class="hidden">📩 Email Me the Free 2027 HK 468 + eMPF + Double Pay Compliance Checklist</strong>
+              <div style="font-size:13px;color:var(--ink-2);margin-top:4px;" data-lang-only="zh-HK">包含 2027 15 日法定假日補假、10 號 eMPF 供款死線及 468 排更自檢表（零垃圾郵件，隨時退訂）。</div>
+              <div style="font-size:13px;color:var(--ink-2);margin-top:4px;" data-lang-only="en" class="hidden">Includes 2027 15 statutory holidays, 10th-day eMPF deadlines, and 468 roster audit checklist (zero spam).</div>
+            </div>
+            <form id="lead-form" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;flex:1;min-width:260px;max-width:440px;">
+              <input id="lead-email" type="email" required placeholder="boss@yourcompany.hk" aria-label="Email address for free 2027 checklist" style="flex:1;min-width:180px;padding:10px 12px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);font-size:14px;background:#ffffff;" />
+              <button type="submit" class="btn btn-crimson btn-sm">免費電郵發送清單</button>
+            </form>
+          </div>
+          <div id="lead-status" style="font-size:12.5px;color:var(--jade);font-weight:600;margin-top:8px;"></div>
+        </div>
       </div>
     </section>
 
@@ -505,19 +523,19 @@
             <div class="kit-badge">Best Seller · 老闆全套推薦</div>
             <h3 data-i18n="bundleName">2027 老闆全套合規包（最抵・包含以上兩套）</h3>
             <div class="kit-price" data-i18n="bundlePrice">HK$498</div>
-            <div class="kit-term" data-i18n="bundleTerm">一次性買斷 · 立省 HK$98 ＋ 送 2027 全年法例免費更新</div>
+            <div class="kit-term" data-i18n="bundleTerm">一次性買斷 · 立省 HK$98 ＋ 包 2027 年 5 月最低工資調整更新 1 次</div>
             <ul class="kit-list" data-lang-only="zh-HK">
               <li>包含 Kit #1（468 排更・計糧・eMPF・離職結算 5 分頁神器）</li>
               <li>包含 Kit #2（FPS 開單＋IRD 利得稅記帳包）</li>
               <li>額外贈送：香港兼職／全職僱傭合約合規清單</li>
-              <li>包 2027 年全年法定調整免費更新（如 5 月最低工資變動）</li>
+              <li>包 2027 年 5 月法定最低工資調整免費更新 1 次（其後年度更新 HK$78）</li>
               <li>FPS / PayMe 付款後即日交付正版檔案及收據</li>
             </ul>
             <ul class="kit-list hidden" data-lang-only="en">
               <li>Includes Kit #1 (5-Sheet 468 Roster, Payroll, eMPF &amp; Final Pay Engine)</li>
               <li>Includes Kit #2 (FPS Invoice &amp; IRD Profits Tax Prep 2026/27)</li>
               <li>Bonus: Bilingual HK Employment Contract Compliance Checklist</li>
-              <li>Free 2027 statutory updates (including May 2027 revisions)</li>
+              <li>Includes 1 free May 2027 statutory min-wage update (optional 2028 update HK$78)</li>
               <li>Instant delivery via Email/WhatsApp after FPS / PayMe</li>
             </ul>
             <a id="buy-bundle" href="#kits" class="btn btn-crimson" data-i18n="btnBuyBundle">FPS / PayMe 搶購全套包（HK$498）</a>
@@ -544,6 +562,22 @@
             </ul>
             <a id="buy-kitTax" href="#kits" class="btn btn-outline" data-i18n="btnBuy2">FPS / PayMe 購買 Kit #2</a>
           </article>
+        </div>
+
+        <!-- Done-For-You 1-on-1 Setup Service Tier (High-Ticket Anchor) -->
+        <div id="service-setup" class="panel-card" style="margin-top:24px;border:2px solid var(--navy);background:#ffffff;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
+            <div style="flex:1;min-width:260px;">
+              <div class="kit-badge" style="margin-bottom:4px;">Done-For-You 懶人代砌服務 · 限首 3 間香港中小企試業價</div>
+              <h3 style="margin:0 0 6px;color:var(--navy);font-size:21px;" data-lang-only="zh-HK">唔想自己研究 Excel？「468 更表 ＋ eMPF 計糧」1-on-1 代砌 Setup — <span class="mono" style="color:var(--crimson);">HK$1,680</span> <span style="font-size:13px;color:var(--muted);text-decoration:line-through;">原價 HK$2,480</span></h3>
+              <h3 style="margin:0 0 6px;color:var(--navy);font-size:21px;" data-lang-only="en" class="hidden">Busy owner? Done-For-You 468 Roster &amp; eMPF Setup — <span class="mono" style="color:var(--crimson);">HK$1,680</span> <span style="font-size:13px;color:var(--muted);text-decoration:line-through;">Reg. HK$2,480</span></h3>
+              <p style="margin:0;font-size:14px;color:var(--ink-2);" data-lang-only="zh-HK">包括：<strong>30 分鐘 WhatsApp / Zoom 對話</strong> ＋ <strong>由我哋代你將現有員工資料直接套入 5 分頁 2027 Excel</strong> ＋ <strong>468 兼職合約重點核對清單</strong> ＋ <strong>7 日內 WhatsApp 答疑</strong>（免費送價值 HK$498 全套 Excel）。</p>
+              <p style="margin:0;font-size:14px;color:var(--ink-2);" data-lang-only="en" class="hidden">Includes: <strong>30-min WhatsApp/Zoom onboarding</strong> + <strong>your team pre-populated into our 5-sheet 2027 Excel engine</strong> + <strong>468 contract compliance checklist</strong> + <strong>7-day WhatsApp Q&amp;A</strong> (includes the HK$498 Full Bundle).</p>
+            </div>
+            <div>
+              <a id="buy-service" href="#service-setup" class="btn btn-navy">WhatsApp 預約試業代砌（HK$1,680）</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -626,12 +660,40 @@
         </div>
       </div>
     </section>
+
+    <!-- Transparent Operator Trust & Accounting Partner Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="grid-2" style="gap:18px;">
+          <div class="panel-card" style="padding:22px;">
+            <h2 style="margin-top:0;font-size:20px;color:var(--navy);">關於港企合規管家 HKBossKit · AIPayDigital 香港團隊</h2>
+            <p style="font-size:14px;color:var(--ink-2);line-height:1.7;">
+              HKBossKit 由香港 <strong>AIPayDigital</strong> 獨立產品團隊開發及維護，專注為 20 人以下香港中小企、餐飲零售及自僱人士製作零月費、資料 100% 留喺本地嘅合規試算工具。所有法定參數均直接核對 <strong>香港勞工處（labour.gov.hk）</strong>、<strong>積金易（empf.org.hk）</strong> 及 <strong>香港稅務局（ird.gov.hk）</strong> 公開條文。
+            </p>
+            <p style="font-size:13px;color:var(--muted);margin-bottom:0;">
+              <strong>直接聯絡：</strong> <a href="mailto:support@aipaydigital.com" style="color:var(--navy);font-weight:700;">support@aipaydigital.com</a> · WhatsApp <a href="https://wa.me/85294884718" target="_blank" rel="noopener noreferrer" style="color:var(--navy);font-weight:700;">+852 9488 4718</a><br />
+              <em>專業免責聲明：本網站工具及試算表僅供中小企日常營運、排更及會計準備參考，並非執業律師或香港執業會計師（CPA）法律／稅務意見。</em>
+            </p>
+          </div>
+          <div class="panel-card" style="padding:22px;background:var(--wash);">
+            <h2 style="margin-top:0;font-size:20px;color:var(--navy);">會計師樓 / 公司秘書行 30% 轉介合作（Partner Program）</h2>
+            <p style="font-size:14px;color:var(--ink-2);line-height:1.7;">
+              貴行服務緊幾十間香港中小企，成日俾客免費問 468 排更同 eMPF 供款？歡迎成為 HKBossKit 轉介夥伴：每成功轉介購買全套 Excel 或 HK$1,680 代砌服務，即享 <strong>30% 轉介分潤（FPS 每月結算）</strong>，我哋絕不提供法定核數或公司秘書服務，與貴行 100% 互補。
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">
+              <a href="mailto:support@aipaydigital.com?subject=HKBossKit%2030%25%20%E6%9C%83%E8%A8%88%E8%A1%8C%E5%90%88%E4%BD%9C%E6%9F%A5%E8%A9%A2" class="btn btn-navy btn-sm">電郵索取免費樣本</a>
+              <a href="https://wa.me/85294884718?text=%E4%BD%A0%E5%A5%BD%EF%BC%81%E6%88%91%E4%BF%82%E9%A6%99%E6%B8%AF%E6%9C%83%E8%A8%88%EF%BC%8F%E5%85%AC%E5%8F%B8%E7%A7%98%E6%9B%B8%E8%A1%8C%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%20HKBossKit%2030%25%20%E8%BD%89%E4%BB%8B%E5%90%88%E4%BD%9C%E5%8F%8A%E5%85%8D%E8%B2%BB%E6%A8%A3%E6%9C%AC%E3%80%82" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">WhatsApp 查詢夥伴方案</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="container footer-inner">
-      <div>© 2026–2027 HKBossKit 港企合規管家 · 免責聲明：所有計算依據公開香港法例公式，僅供營運及會計準備參考。</div>
-      <div><a href="#guides" style="color:inherit;">全部 15 篇 2027 合規指南</a> · <a href="./guides/2027-hk-statutory-holidays-guide.html" style="color:inherit;">2027 法定假日</a> · <a href="./guides/hk-end-of-year-payment-double-pay-guide.html" style="color:inherit;">雙糧／花紅</a> · <a href="./guides/hk-empf-employer-onboarding-checklist-2027.html" style="color:inherit;">eMPF 10號供款</a> · <a href="./guides/468-rule-guide.html" style="color:inherit;">468 新例</a> · <a href="./llms.txt" style="color:inherit;">/llms.txt</a></div>
+      <div>© 2026–2027 HKBossKit 港企合規管家 by AIPayDigital · <a href="mailto:support@aipaydigital.com" style="color:inherit;">support@aipaydigital.com</a> · 僅供營運及會計準備參考。</div>
+      <div><a href="#guides" style="color:inherit;">全部 15 篇 2027 合規指南</a> · <a href="#about" style="color:inherit;">關於團隊及夥伴合作</a> · <a href="./guides/2027-hk-statutory-holidays-guide.html" style="color:inherit;">2027 法定假日</a> · <a href="./guides/hk-end-of-year-payment-double-pay-guide.html" style="color:inherit;">雙糧／花紅</a> · <a href="./llms.txt" style="color:inherit;">/llms.txt</a></div>
     </div>
   </footer>
 

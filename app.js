@@ -16,20 +16,20 @@
       navKits: "2027 Excel 買斷包",
       navCompare: "點解唔用月費 SaaS",
       headerCta: "HK$498 全套買斷",
-      eyebrow: "2026–2027 香港最新勞工及稅務法例 · 100% 瀏覽器本地運算・資料零上傳",
-      heroTitle: "唔使月月俾幾百蚊買 HR 軟件。一個瀏覽器 + Excel 搞掂 468、eMPF、取消對沖同 FPS 開單。",
+      eyebrow: "468 連續性合約實施將滿一週年 · 100% 瀏覽器本地運算・資料零上傳",
+      heroTitle: "468 實施將滿一週年：你公司嘅兼職更表有冇無意中招？一個瀏覽器 + Excel 搞掂 468、eMPF 同離職結算。",
       heroSub:
-        "專為香港小店、餐飲、零售、補習社、診所及 Freelancer 而設：即時檢查 2026 年 1 月生效嘅「468 連續性合約」、HK$43.10 最低工資、eMPF 供款、取消強積金對沖拆帳，仲有免費 FPS 轉數快 QR 報價單／發票 PDF 生成器。",
-      meta1: "✓ 468 新例（2026.01.18 生效）",
-      meta2: "✓ 最低工資 HK$43.10（2026.05.01 生效）",
-      meta3: "✓ eMPF + 取消對沖分拆",
+        "專為香港小店、餐飲、零售、補習社、診所及 Freelancer 而設：即時自檢已生效近一年嘅「468 連續性合約」、HK$43.10 最低工資、全港 eMPF 供款、取消強積金對沖拆帳，仲有免費 FPS 轉數快 QR 報價單／發票 PDF 生成器。",
+      meta1: "✓ 468 一週年合規自檢（2026.01.18 起生效）",
+      meta2: "✓ 最低工資 HK$43.10（2026.05.01 起生效）",
+      meta3: "✓ 全港 eMPF + 取消對沖分拆",
       meta4: "✓ 零伺服器上傳・私隱 100% 本地",
       tab468: "① 468 滾動工時預警器",
       tabMpf: "② 713 / MPF / 取消對沖計算機",
       tabFps: "③ FPS 轉數快 QR 發票生成器",
       tabFinal: "④ 離職結算・代通知金・年假折現",
-      storeTitle: "2027 港企 Excel 買斷神器（一次性付款・零月費）",
-      storeSub: "傳統香港 HR／會計雲端系統每年動輒 HK$3,600–$12,000。HKBossKit 一次買斷，100% 保留喺你部電腦，公式經自動化測試零錯誤。",
+      storeTitle: "2027 港企 Excel 買斷神器 ＋ 懶人 1-on-1 代砌服務",
+      storeSub: "傳統香港 HR／會計雲端系統每年動輒 HK$3,600–$12,000。HKBossKit 一次買斷離線自用，或直接預約 HK$1,680 專人代砌更表及計糧 Setup，公式經自動化測試零錯誤。",
       kit1Name: "港企 468 排更・計糧・eMPF 神器 2027",
       kit1Price: "HK$348",
       kit1Term: "一次性買斷 · 支援 Excel & Google Sheets",
@@ -38,7 +38,7 @@
       kit2Term: "一次性買斷 · 對應 2026/27 BIR51 / BIR52 / BIR60",
       bundleName: "2027 老闆全套合規包（最抵・包含以上兩套）",
       bundlePrice: "HK$498",
-      bundleTerm: "一次性買斷 · 立省 HK$98 ＋ 送 2027 全年法例免費更新",
+      bundleTerm: "一次性買斷 · 立省 HK$98 ＋ 包 2027 年 5 月最低工資調整更新 1 次",
       btnBuy1: "FPS / PayMe 購買 Kit #1",
       btnBuy2: "FPS / PayMe 購買 Kit #2",
       btnBuyBundle: "FPS / PayMe 搶購全套包（HK$498）",
@@ -50,23 +50,23 @@
       brandName: "HKBossKit",
       brandTag: "HK Compliance 2027",
       navTools: "Free Calculators",
-      navKits: "2027 Buyout Kits",
-      navCompare: "Why One-Time Buyout",
-      headerCta: "HK$498 Full Bundle",
-      eyebrow: "2026–2027 Hong Kong Labor & Tax Rules · 100% Browser-Local · Zero Server Upload",
-      heroTitle: "Skip monthly HK HR SaaS subscriptions. Master the 468 Rule, eMPF, MPF Offsetting & FPS Invoicing locally.",
+      navKits: "Excel Kits & Setup",
+      navCompare: "Why Buyout",
+      headerCta: "HK$498 Bundle",
+      eyebrow: "468 Rule Turns 1 Year Old This Month · 100% Browser-Local · Zero Server Upload",
+      heroTitle: "Has your Hong Kong part-time roster quietly triggered 468 liability? Audit 468, eMPF & Final Pay locally.",
       heroSub:
-        "Built for Hong Kong cafes, retail shops, tutoring centres, clinics, and freelancers. Instantly check the 417/468 Continuous Contract rule (eff. 18 Jan 2026), HK$43.10 minimum wage, eMPF contributions, post-May-2025 MPF offsetting splits, and generate scannable HKMA FPS QR PDF invoices.",
-      meta1: "✓ 468 Rule (Eff. 18 Jan 2026)",
-      meta2: "✓ HK$43.10 Min Wage (Eff. 1 May 2026)",
-      meta3: "✓ eMPF & Offsetting Split",
+        "Built for Hong Kong cafes, retail shops, tutoring centres, clinics, and freelancers. Audit your team against the 417/468 Continuous Contract rule (in force since 18 Jan 2026), HK$43.10 minimum wage, eMPF contributions, post-May-2025 MPF offsetting splits, and generate scannable HKMA FPS QR PDF invoices.",
+      meta1: "✓ 468 1-Year Audit (In Force 18 Jan 2026)",
+      meta2: "✓ HK$43.10 Min Wage (In Force 1 May 2026)",
+      meta3: "✓ Full eMPF & Offsetting Split",
       meta4: "✓ 100% Client-Side Privacy",
       tab468: "1. 468 Rolling Hours Checker",
       tabMpf: "2. 713 / MPF / Offsetting Calc",
       tabFps: "3. HK FPS QR Invoice Builder",
       tabFinal: "4. Final Pay, Notice & Leave",
-      storeTitle: "2027 Hong Kong Excel Buyout Kits (One-Time Payment · Zero Monthly Fee)",
-      storeSub: "Cloud HK payroll/accounting apps cost HK$3,600–$12,000/yr forever. Buy once, keep 100% of sensitive payroll records offline, and save hours ahead of April 2027 IRD tax filing.",
+      storeTitle: "2027 Hong Kong Excel Buyout Kits + Done-For-You Setup Service",
+      storeSub: "Cloud HK payroll/accounting apps cost HK$3,600–$12,000/yr forever. Buy the offline Excel kits once, or book our HK$1,680 Done-For-You 468 & eMPF Setup Service.",
       kit1Name: "HK 468 Roster, Payroll & eMPF Engine 2027",
       kit1Price: "HK$348",
       kit1Term: "One-time buyout · Excel & Google Sheets",
@@ -75,7 +75,7 @@
       kit2Term: "One-time buyout · Mapped to BIR51 / BIR52 / BIR60",
       bundleName: "2027 Complete HK Boss Bundle (Both Kits)",
       bundlePrice: "HK$498",
-      bundleTerm: "One-time buyout · Save HK$98 + Free 2027 Statutory Updates",
+      bundleTerm: "One-time buyout · Save HK$98 + 1 Free May 2027 Statutory Update",
       btnBuy1: "Order Kit #1 (FPS / PayMe)",
       btnBuy2: "Order Kit #2 (FPS / PayMe)",
       btnBuyBundle: "Order Complete Bundle (HK$498)",
@@ -143,6 +143,13 @@
         msg: isZh
           ? "你好！我想用 FPS / PayMe 購買 HKBossKit 2027 老闆全套合規包（Kit #1 + Kit #2，HK$498）。"
           : "Hi! I want to order the HKBossKit 2027 Complete Boss Bundle (HK$498) via FPS/PayMe.",
+      },
+      {
+        id: "buy-service",
+        href: cfg.checkoutLinks.serviceSetup,
+        msg: isZh
+          ? "你好！我想查詢／預約【468 排更 + eMPF 計糧 1-on-1 懶人代砌 Setup 服務】（試業價 HK$1,680）。"
+          : "Hi! I'd like to inquire about the Done-For-You HK 468 Roster + eMPF Setup Service (Pilot HK$1,680).",
       },
     ];
     map.forEach((item) => {
@@ -505,6 +512,40 @@
           const fxEl = $("xlsx-formula-text");
           if (fxEl && btn.getAttribute("data-fx")) fxEl.textContent = btn.getAttribute("data-fx");
         });
+      });
+    }
+
+    const leadForm = $("lead-form");
+    if (leadForm) {
+      leadForm.addEventListener("submit", async (ev) => {
+        ev.preventDefault();
+        const emailInput = $("lead-email");
+        const statusEl = $("lead-status");
+        const email = (emailInput?.value || "").trim();
+        if (!email) return;
+        const isZh = currentLang === "zh-HK";
+        if (cfg.emailCaptureEndpoint) {
+          try {
+            const resp = await fetch(cfg.emailCaptureEndpoint, {
+              method: "POST",
+              headers: { "Content-Type": "application/json", Accept: "application/json" },
+              body: JSON.stringify({ email, source: "hkbosskit-2027-checklist", lang: currentLang }),
+            });
+            if (resp.ok) {
+              statusEl.textContent = isZh
+                ? "✅ 已收到！《2027 港企合規清單》會發送至你嘅電郵。"
+                : "✅ Sent! Check your inbox for the 2027 HK Compliance Checklist.";
+              emailInput.value = "";
+              return;
+            }
+          } catch {}
+        }
+        const subj = encodeURIComponent("索取免費《2027 港企 468 + eMPF + 雙糧合規核對清單》");
+        const body = encodeURIComponent(`你好 HKBossKit 團隊，\n\n請發送免費《2027 港企合規自檢清單》至：${email}\n\n謝謝！`);
+        window.location.href = `mailto:${cfg.contactEmail || "support@aipaydigital.com"}?subject=${subj}&body=${body}`;
+        statusEl.textContent = isZh
+          ? `✅ 已開啟電郵發送至 ${cfg.contactEmail}（亦可直接 WhatsApp +852 9488 4718 即時索取）`
+          : `✅ Email draft opened to ${cfg.contactEmail} (or WhatsApp +852 9488 4718 for instant copy).`;
       });
     }
 
